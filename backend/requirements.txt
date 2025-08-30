@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-mysqldb
+flask-jwt-extended
+python-dotenv
+twilio
+scikit-learn
+pandas
+flask
+openai
+python-dotenv

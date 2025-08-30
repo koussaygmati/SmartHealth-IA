@@ -1,0 +1,39 @@
+# === Python / Flask ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+env/
+venv/
+*.egg-info/
+*.egg
+.DS_Store
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# === Logs ===
+*.log
+
+# === Frontend React ===
+node_modules/
+build/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# === OS files ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Others ===
+*.bak
+*.swp

@@ -1,0 +1,56 @@
+/* Dégradé de fond violet → noir */
+.appointments-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4b0082, #000000);
+  color: #fff;
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #e0d4ff;
+}
+
+/* Boutons en haut */
+.header-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #6c2bd9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #8a4fff;
+}
+
+.logout-btn {
+  background-color: #ff4c4c;
+}
+
+.logout-btn:hover {
+  background-color: #e22e2e;
+}
+
+/* Loading et erreur */
+.loading, .error {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.error {
+  color: #ffb3b3;
+}
